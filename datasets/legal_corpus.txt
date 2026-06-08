@@ -1,0 +1,9 @@
+Section 66 of the Information Technology Act, 2000: Punishment for hacking. Whoever dishonestly or fraudulently accesses a computer resource or network shall be punished with imprisonment up to three years or fine.
+
+Section 66C of the Information Technology Act, 2000: Punishment for identity theft. Whoever fraudulently or dishonestly makes use of another person’s electronic signature, password, or any other unique identification feature shall be punished with imprisonment up to three years and fine.
+
+Section 72 of the Information Technology Act, 2000: Breach of confidentiality and privacy. A person who, while providing services under a contract, secures access to any electronic record and discloses it without consent shall be punished.
+
+Section 75 of the Information Technology Act, 2000: Act where no specific penalty or contravention is provided. The provisions of this Act shall apply for any offense or contravention not covered elsewhere.
+
+Cybercrime prevention best practice: Preserve evidence in original format, capture headers, URLs, transaction IDs, and time stamps. Do not alter screenshots or metadata when reporting phishing attempts.
